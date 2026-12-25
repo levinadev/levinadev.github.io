@@ -1,0 +1,248 @@
+{
+  "courses": [
+    {
+      "id": 289270,
+      "title": "Программирование на Python",
+      "description": "Основы Python, функции, коллекции и классы.",
+      "level": "Начальный",
+      "categories": [
+        "python"
+      ],
+      "free": true,
+      "priceLabel": "Бесплатно",
+      "buttonLabel": "Начать бесплатно",
+      "cover": "assets/course-289270.png",
+      "url": "https://stepik.org/a/289270"
+    },
+    {
+      "id": 305315,
+      "title": "Подводные камни Python",
+      "description": "Неочевидное поведение Python и скрытые ошибки.",
+      "level": "Средний",
+      "categories": [
+        "python"
+      ],
+      "free": false,
+      "priceLabel": "1 990 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-305315.jpg",
+      "url": "https://stepik.org/a/305315"
+    },
+    {
+      "id": 308971,
+      "title": "Алгоритмы и структуры данных на практике",
+      "description": "Поиск, сортировки, графы и структуры данных.",
+      "level": "Средний",
+      "categories": [
+        "cs",
+        "python"
+      ],
+      "free": false,
+      "priceLabel": "2 490 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-308971.jpg",
+      "url": "https://stepik.org/a/308971"
+    },
+    {
+      "id": 303724,
+      "title": "Тренажёр по ошибкам в Python",
+      "description": "Поиск ошибок и отладка Python-кода.",
+      "level": "Средний",
+      "categories": [
+        "python"
+      ],
+      "free": true,
+      "priceLabel": "Бесплатно",
+      "buttonLabel": "Начать бесплатно",
+      "cover": "assets/course-303724.jpg",
+      "url": "https://stepik.org/a/303724"
+    },
+    {
+      "id": 296667,
+      "title": "Нейросети без магии",
+      "description": "Промпты, нейросети и практические ИИ-проекты.",
+      "level": "Начальный",
+      "categories": [
+        "ai"
+      ],
+      "free": false,
+      "priceLabel": "2 890 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-296667.jpg",
+      "url": "https://stepik.org/a/296667"
+    },
+    {
+      "id": 294917,
+      "title": "Задачник на Python",
+      "description": "300 задач от основ Python до ООП и алгоритмов.",
+      "level": "Начальный",
+      "categories": [
+        "python"
+      ],
+      "free": false,
+      "priceLabel": "1 990 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-294917.jpeg",
+      "url": "https://stepik.org/a/294917"
+    },
+    {
+      "id": 303987,
+      "title": "Computer Science простыми словами",
+      "description": "Алгоритмы, память, SQL и устройство компьютера.",
+      "level": "Начальный",
+      "categories": [
+        "cs",
+        "python"
+      ],
+      "free": false,
+      "priceLabel": "2 890 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-303987.png",
+      "url": "https://stepik.org/a/303987"
+    },
+    {
+      "id": 302649,
+      "title": "Программирование на JavaScript",
+      "description": "JavaScript, DOM, асинхронность и fetch.",
+      "level": "Начальный",
+      "categories": [
+        "web"
+      ],
+      "free": false,
+      "priceLabel": "3 900 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-302649.jpg",
+      "url": "https://stepik.org/a/302649"
+    },
+    {
+      "id": 302580,
+      "title": "Практический курс по Flask",
+      "description": "Веб-приложения, API, базы данных и тесты.",
+      "level": "Начальный",
+      "categories": [
+        "web",
+        "python"
+      ],
+      "free": false,
+      "priceLabel": "3 900 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-302580.png",
+      "url": "https://stepik.org/a/302580"
+    },
+    {
+      "id": 296990,
+      "title": "Celery и Redis. Фоновые задачи в Python и запросы к ИИ",
+      "description": "Фоновые задачи, очереди, расписание и запросы к ИИ.",
+      "level": "Средний",
+      "categories": [
+        "web",
+        "python",
+        "ai"
+      ],
+      "free": false,
+      "priceLabel": "3 900 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-296990.png",
+      "url": "https://stepik.org/a/296990"
+    },
+    {
+      "id": 307950,
+      "title": "Математика айтишника",
+      "description": "Математика, сети и кодировки на примерах Python.",
+      "level": "Начальный",
+      "categories": [
+        "cs",
+        "python"
+      ],
+      "free": false,
+      "priceLabel": "3 900 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-307950.png",
+      "url": "https://stepik.org/a/307950"
+    },
+    {
+      "id": 287877,
+      "title": "Сайт с нуля: Frontend, Backend и публикация в интернет",
+      "description": "HTML, CSS, Python и публикация своего сайта.",
+      "level": "Начальный",
+      "categories": [
+        "web"
+      ],
+      "free": false,
+      "priceLabel": "3 900 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-287877.png",
+      "url": "https://stepik.org/a/287877"
+    },
+    {
+      "id": 296991,
+      "title": "Английский в работе программиста",
+      "description": "Документация, сообщения об ошибках и рабочий английский.",
+      "level": "Для изучающих IT",
+      "categories": [
+        "other"
+      ],
+      "free": false,
+      "priceLabel": "2 890 ₽",
+      "buttonLabel": "Купить",
+      "cover": "assets/course-296991.png",
+      "url": "https://stepik.org/a/296991"
+    },
+    {
+      "id": 304082,
+      "title": "Как не попасться мошенникам. Звонки, дипфейки и фишинг",
+      "description": "Как распознать фишинг, дипфейки и обман.",
+      "level": "Начальный",
+      "categories": [
+        "other"
+      ],
+      "free": true,
+      "priceLabel": "Бесплатно",
+      "buttonLabel": "Начать бесплатно",
+      "cover": "assets/course-304082.png",
+      "url": "https://stepik.org/a/304082"
+    },
+    {
+      "id": 297967,
+      "title": "ИБ на примерах из сериала «Мистер Робот»",
+      "description": "Основы информационной безопасности на примерах сериала.",
+      "level": "Начальный",
+      "categories": [
+        "other"
+      ],
+      "free": true,
+      "priceLabel": "Бесплатно",
+      "buttonLabel": "Начать бесплатно",
+      "cover": "assets/course-297967.png",
+      "url": "https://stepik.org/a/297967"
+    },
+    {
+      "id": 304460,
+      "title": "Адское программирование",
+      "description": "Язык Ada, строгая типизация, пакеты и контракты.",
+      "level": "Средний",
+      "categories": [
+        "other"
+      ],
+      "free": true,
+      "priceLabel": "Бесплатно",
+      "buttonLabel": "Начать бесплатно",
+      "cover": "assets/course-304460.jpg",
+      "url": "https://stepik.org/a/304460"
+    },
+    {
+      "id": 309674,
+      "title": "Учим робота наряжать ёлку",
+      "description": "Команды, циклы и условия в новогодней практике.",
+      "level": "Начальный",
+      "categories": [
+        "other"
+      ],
+      "free": true,
+      "priceLabel": "Бесплатно",
+      "buttonLabel": "Начать бесплатно",
+      "cover": "assets/course-309674.webp",
+      "url": "https://stepik.org/a/309674"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "order": [
+    289270,
+    305315,
+    308971,
+    303724,
+    296667,
+    294917,
+    303987,
+    302649,
+    302580,
+    296990,
+    307950,
+    287877,
+    296991,
+    304082,
+    297967,
+    304460,
+    309674
+  ],
+  "courses": {
+    "289270": {
+      "title": "Программирование на Python",
+      "level": "Начальный",
+      "description": "Основы Python, функции, коллекции и классы.",
+      "categories": ["python"],
+      "cover": "assets/course-289270.png"
+    },
+    "305315": {
+      "title": "Подводные камни Python",
+      "level": "Средний",
+      "description": "Неочевидное поведение Python и скрытые ошибки.",
+      "categories": ["python"],
+      "cover": "assets/course-305315.jpg"
+    },
+    "308971": {
+      "title": "Алгоритмы и структуры данных на практике",
+      "level": "Средний",
+      "description": "Поиск, сортировки, графы и структуры данных.",
+      "categories": ["cs", "python"],
+      "cover": "assets/course-308971.jpg"
+    },
+    "303724": {
+      "title": "Тренажёр по ошибкам в Python",
+      "level": "Средний",
+      "description": "Поиск ошибок и отладка Python-кода.",
+      "categories": ["python"],
+      "cover": "assets/course-303724.jpg"
+    },
+    "296667": {
+      "title": "Нейросети без магии",
+      "level": "Начальный",
+      "description": "Промпты, нейросети и практические ИИ-проекты.",
+      "categories": ["ai"],
+      "cover": "assets/course-296667.jpg"
+    },
+    "294917": {
+      "title": "Задачник на Python",
+      "level": "Начальный",
+      "description": "300 задач от основ Python до ООП и алгоритмов.",
+      "categories": ["python"],
+      "cover": "assets/course-294917.jpeg"
+    },
+    "303987": {
+      "title": "Computer Science простыми словами",
+      "level": "Начальный",
+      "description": "Алгоритмы, память, SQL и устройство компьютера.",
+      "categories": ["cs", "python"],
+      "cover": "assets/course-303987.png"
+    },
+    "302649": {
+      "title": "Программирование на JavaScript",
+      "level": "Начальный",
+      "description": "JavaScript, DOM, асинхронность и fetch.",
+      "categories": ["web"],
+      "cover": "assets/course-302649.jpg"
+    },
+    "302580": {
+      "title": "Практический курс по Flask",
+      "level": "Начальный",
+      "description": "Веб-приложения, API, базы данных и тесты.",
+      "categories": ["web", "python"],
+      "cover": "assets/course-302580.png"
+    },
+    "296990": {
+      "title": "Celery и Redis. Фоновые задачи в Python и запросы к ИИ",
+      "level": "Средний",
+      "description": "Фоновые задачи, очереди, расписание и запросы к ИИ.",
+      "categories": ["web", "python", "ai"],
+      "cover": "assets/course-296990.png"
+    },
+    "307950": {
+      "title": "Математика айтишника",
+      "level": "Начальный",
+      "description": "Математика, сети и кодировки на примерах Python.",
+      "categories": ["cs", "python"],
+      "cover": "assets/course-307950.png"
+    },
+    "287877": {
+      "title": "Сайт с нуля: Frontend, Backend и публикация в интернет",
+      "level": "Начальный",
+      "description": "HTML, CSS, Python и публикация своего сайта.",
+      "categories": ["web"],
+      "cover": "assets/course-287877.png"
+    },
+    "296991": {
+      "title": "Английский в работе программиста",
+      "level": "Для изучающих IT",
+      "description": "Документация, сообщения об ошибках и рабочий английский.",
+      "categories": ["other"],
+      "cover": "assets/course-296991.png"
+    },
+    "304082": {
+      "title": "Как не попасться мошенникам. Звонки, дипфейки и фишинг",
+      "level": "Начальный",
+      "description": "Как распознать фишинг, дипфейки и обман.",
+      "categories": ["other"],
+      "cover": "assets/course-304082.png"
+    },
+    "297967": {
+      "title": "ИБ на примерах из сериала «Мистер Робот»",
+      "level": "Начальный",
+      "description": "Основы информационной безопасности на примерах сериала.",
+      "categories": ["other"],
+      "cover": "assets/course-297967.png"
+    },
+    "304460": {
+      "title": "Адское программирование",
+      "level": "Средний",
+      "description": "Язык Ada, строгая типизация, пакеты и контракты.",
+      "categories": ["other"],
+      "cover": "assets/course-304460.jpg"
+    },
+    "309674": {
+      "title": "Учим робота наряжать ёлку",
+      "level": "Начальный",
+      "description": "Команды, циклы и условия в новогодней практике.",
+      "categories": ["other"],
+      "cover": "assets/course-309674.webp"
+    }
+  }
+}
