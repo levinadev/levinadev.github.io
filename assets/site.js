@@ -39,11 +39,21 @@
     const buttonClass = free ? 'button free-button' : 'button buy-button';
     const priceClass = free ? 'course-price free-price' : 'course-price';
     const buttonLabel = c.buttonLabel || (free ? 'Начать бесплатно' : 'Купить');
-    const priceLabel = c.priceLabel || (free ? 'Бесплатно' : '');
+    let priceLabel = c.priceLabel || (free ? 'Бесплатно' : '');
+    let oldPriceLabel = c.oldPriceLabel || '';
+    let promoUntilLabel = c.promoUntilLabel || '';
+    if (oldPriceLabel && c.promoEndsAt && Date.parse(c.promoEndsAt) <= Date.now()) {
+      priceLabel = oldPriceLabel;
+      oldPriceLabel = '';
+      promoUntilLabel = '';
+    }
+    const priceMarkup = oldPriceLabel
+      ? `<div class="price-block"><div class="price-values"><strong class="${priceClass}">${esc(priceLabel)}</strong><s class="old-price">${esc(oldPriceLabel)}</s></div>${promoUntilLabel ? `<span class="promo-until">${esc(promoUntilLabel)}</span>` : ''}</div>`
+      : `<strong class="${priceClass}">${esc(priceLabel)}</strong>`;
     return `<article class="course" data-category="${esc(categories)}" data-free="${free}" id="course-${esc(c.id)}">
   <div class="course-top"><img class="course-cover" loading="lazy" decoding="async" src="${esc(c.cover || 'assets/favicon.png')}" alt="" width="68" height="68"><div class="course-heading"><span class="course-level">${esc(c.level || '')}</span><h3>${esc(c.title || '')}</h3></div></div>
   <p class="course-desc">${esc(c.description || '')}</p>
-  <div class="course-footer"><strong class="${priceClass}">${esc(priceLabel)}</strong><a class="${buttonClass}" target="_blank" rel="noopener" href="${esc(c.url || '')}" data-stepik="${esc(c.id)}" aria-label="${esc(buttonLabel + ': ' + (c.title || ''))}">${esc(buttonLabel)}</a></div>
+  <div class="course-footer">${priceMarkup}<a class="${buttonClass}" target="_blank" rel="noopener" href="${esc(c.url || '')}" data-stepik="${esc(c.id)}" aria-label="${esc(buttonLabel + ': ' + (c.title || ''))}">${esc(buttonLabel)}</a></div>
 </article>`;
   }
 
