@@ -61,6 +61,10 @@ nav a:hover,.footer a:hover{color:#527d16}
 .course-desc{font-size:14px;color:#55657a;line-height:1.5;min-height:42px}
 .course-footer{margin-top:auto;border-top:1px solid #edf0ef;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .course-price{font-size:18px;font-weight:780;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.price-block{display:flex;flex-direction:column;gap:2px;min-width:0}
+.price-values{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.old-price{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.promo-until{font-size:12px;line-height:1.25;color:var(--muted);white-space:nowrap}
 .free-price{color:#41682a;font-size:15px}
 .buy-button{background:var(--navy);color:#fff;min-width:111px}
 .buy-button:hover{background:#283d51}

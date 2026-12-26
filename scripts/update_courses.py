@@ -16,6 +16,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
@@ -165,21 +166,95 @@ def auto_categories(course: dict, tag_titles: dict[int, str]) -> list[str]:
     return categories or ["other"]
 
 
-def format_price(course: dict) -> tuple[bool, str, str]:
-    if not course.get("is_paid"):
-        return True, "Бесплатно", "Начать бесплатно"
+MONTHS_GENITIVE = (
+    "января",
+    "февраля",
+    "марта",
+    "апреля",
+    "мая",
+    "июня",
+    "июля",
+    "августа",
+    "сентября",
+    "октября",
+    "ноября",
+    "декабря",
+)
+MOSCOW_TZ = timezone(timedelta(hours=3))
 
-    raw_price = course.get("price")
+
+def parse_price(raw_price: object) -> int | None:
     if raw_price is None or raw_price == "":
-        return False, "Платно", "На Stepik"
-
+        return None
     try:
-        amount = int(Decimal(str(raw_price)).quantize(Decimal("1")))
+        return int(Decimal(str(raw_price)).quantize(Decimal("1")))
     except (InvalidOperation, ValueError):
-        return False, "Платно", "На Stepik"
+        return None
 
-    formatted = f"{amount:,}".replace(",", " ")
-    return False, f"{formatted} ₽", "Купить"
+
+def format_rubles(amount: int) -> str:
+    return f"{amount:,}".replace(",", " ") + " ₽"
+
+
+def parse_promo_end(course: dict) -> datetime | None:
+    raw = course.get("default_promo_code_expire_date")
+    if not raw:
+        return None
+    try:
+        value = datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if value.tzinfo is None:
+        value = value.replace(tzinfo=timezone.utc)
+    return value
+
+
+def format_price(course: dict) -> dict:
+    if not course.get("is_paid"):
+        return {
+            "free": True,
+            "priceLabel": "Бесплатно",
+            "buttonLabel": "Начать бесплатно",
+        }
+
+    base_amount = parse_price(course.get("price"))
+    if base_amount is None:
+        return {
+            "free": False,
+            "priceLabel": "Платно",
+            "buttonLabel": "На Stepik",
+        }
+
+    result = {
+        "free": False,
+        "priceLabel": format_rubles(base_amount),
+        "buttonLabel": "Купить",
+    }
+
+    promo_amount = parse_price(course.get("default_promo_code_price"))
+    promo_end = parse_promo_end(course)
+    now = datetime.now(timezone.utc)
+    if (
+        promo_amount is not None
+        and promo_amount < base_amount
+        and promo_end is not None
+        and promo_end > now
+    ):
+        local_end = promo_end.astimezone(MOSCOW_TZ)
+        result.update(
+            {
+                "priceLabel": format_rubles(promo_amount),
+                "oldPriceLabel": format_rubles(base_amount),
+                "promoEndsAt": promo_end.astimezone(timezone.utc)
+                .isoformat()
+                .replace("+00:00", "Z"),
+                "promoUntilLabel": (
+                    f"до {local_end.day} "
+                    f"{MONTHS_GENITIVE[local_end.month - 1]} {local_end.year}"
+                ),
+            }
+        )
+    return result
 
 
 def build_course(
@@ -188,7 +263,7 @@ def build_course(
     tag_titles: dict[int, str],
 ) -> dict:
     course_id = int(course["id"])
-    is_free, price_label, button_label = format_price(course)
+    price = format_price(course)
     title = str(override.get("title") or course.get("title") or f"Курс {course_id}").strip()
     cover = override.get("cover") or course.get("cover") or "assets/favicon.png"
     categories = override.get("categories") or auto_categories(course, tag_titles)
@@ -201,18 +276,22 @@ def build_course(
         str(course.get("summary") or "")
     )
 
-    return {
+    item = {
         "id": course_id,
         "title": title,
         "description": description,
         "level": level,
         "categories": categories,
-        "free": is_free,
-        "priceLabel": price_label,
-        "buttonLabel": button_label,
+        "free": price["free"],
+        "priceLabel": price["priceLabel"],
+        "buttonLabel": price["buttonLabel"],
         "cover": cover,
         "url": f"https://stepik.org/a/{course_id}",
     }
+    for key in ("oldPriceLabel", "promoEndsAt", "promoUntilLabel"):
+        if key in price:
+            item[key] = price[key]
+    return item
 
 
 def main() -> int:

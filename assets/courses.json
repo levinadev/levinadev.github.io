@@ -23,10 +23,13 @@
         "python"
       ],
       "free": false,
-      "priceLabel": "1 990 ₽",
+      "priceLabel": "995 ₽",
       "buttonLabel": "Купить",
       "cover": "assets/course-305315.jpg",
-      "url": "https://stepik.org/a/305315"
+      "url": "https://stepik.org/a/305315",
+      "oldPriceLabel": "1 990 ₽",
+      "promoEndsAt": "2027-01-09T20:59:59.999000Z",
+      "promoUntilLabel": "до 9 января 2027"
     },
     {
       "id": 308971,
@@ -38,10 +41,13 @@
         "python"
       ],
       "free": false,
-      "priceLabel": "2 490 ₽",
+      "priceLabel": "1 743 ₽",
       "buttonLabel": "Купить",
       "cover": "assets/course-308971.jpg",
-      "url": "https://stepik.org/a/308971"
+      "url": "https://stepik.org/a/308971",
+      "oldPriceLabel": "2 490 ₽",
+      "promoEndsAt": "2027-01-03T20:59:59Z",
+      "promoUntilLabel": "до 3 января 2027"
     },
     {
       "id": 303724,
@@ -66,10 +72,13 @@
         "ai"
       ],
       "free": false,
-      "priceLabel": "2 890 ₽",
+      "priceLabel": "1 916 ₽",
       "buttonLabel": "Купить",
       "cover": "assets/course-296667.jpg",
-      "url": "https://stepik.org/a/296667"
+      "url": "https://stepik.org/a/296667",
+      "oldPriceLabel": "2 890 ₽",
+      "promoEndsAt": "2027-01-09T20:59:59.999000Z",
+      "promoUntilLabel": "до 9 января 2027"
     },
     {
       "id": 294917,
@@ -95,10 +104,13 @@
         "python"
       ],
       "free": false,
-      "priceLabel": "2 890 ₽",
+      "priceLabel": "1 900 ₽",
       "buttonLabel": "Купить",
       "cover": "assets/course-303987.png",
-      "url": "https://stepik.org/a/303987"
+      "url": "https://stepik.org/a/303987",
+      "oldPriceLabel": "2 890 ₽",
+      "promoEndsAt": "2027-01-18T20:59:59.999000Z",
+      "promoUntilLabel": "до 18 января 2027"
     },
     {
       "id": 302649,
@@ -109,7 +121,7 @@
         "web"
       ],
       "free": false,
-      "priceLabel": "3 900 ₽",
+      "priceLabel": "2 790 ₽",
       "buttonLabel": "Купить",
       "cover": "assets/course-302649.jpg",
       "url": "https://stepik.org/a/302649"
@@ -169,10 +181,13 @@
         "web"
       ],
       "free": false,
-      "priceLabel": "3 900 ₽",
+      "priceLabel": "2 730 ₽",
       "buttonLabel": "Купить",
       "cover": "assets/course-287877.png",
-      "url": "https://stepik.org/a/287877"
+      "url": "https://stepik.org/a/287877",
+      "oldPriceLabel": "3 900 ₽",
+      "promoEndsAt": "2027-01-15T20:59:59.999000Z",
+      "promoUntilLabel": "до 15 января 2027"
     },
     {
       "id": 296991,
